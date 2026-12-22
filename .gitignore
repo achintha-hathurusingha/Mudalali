@@ -14,3 +14,6 @@ operator-commands.txt
 
 # DBHub connector config - contains a database credential
 dbhub.toml
+
+# Local Claude Code settings
+.claude/settings.local.json
