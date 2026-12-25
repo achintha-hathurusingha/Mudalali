@@ -48,11 +48,11 @@ database holds customer names, phone numbers and addresses.
 ## Try it without WhatsApp
 
 ```bash
-npm test                               # 19 pipeline tests against an in-memory Postgres. Free, offline.
+npm test                               # 46 pipeline tests against an in-memory Postgres. Free, offline.
 npm run smoke                          # offline: schema, prompt, delivery rules. No API key needed.
 npm run try                            # run data/testset.json through the model
 npm run try -- "denim eka kiyada?"     # one ad-hoc message
-npm run test:cx                        # 18 multi-turn conversations, asserts on what the customer sees
+npm run test:cx                        # 24 multi-turn conversations, asserts on what the customer sees
 LLM_PROVIDER=claude npm run test:cx    # same scenarios, other model - compare quality
 CHANNEL=console DEBOUNCE_MS=0 npm run dev   # full pipeline in the terminal, `me: <cmd>` acts as operator
 ```
